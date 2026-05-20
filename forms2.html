@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Grovis</h1>
+            <h2>Informações do veículo</h2>
+        </header>
+        <section>
+            <form action="fim.html" method="GET">
+                <!-- Aplicando cada pergunta -->
+                <div>
+                    <label for="placa"><p>1. Placa</p></label>
+                    <input name="placa"type="text" />
+                </div>
+
+                <div>
+                    <label for="modelo"><p>2. Modelo</p></label>
+                    <input name="modelo"type="text" />
+                </div>
+
+                <div>
+                    <label for="cor"><p>3. Cor</p></label>
+                    <input name="cor"type="text" />
+                </div>
+
+                <div>
+                    <label for="ano"><p>4. Ano</p></label>
+                    <input name="ano"type="date" />
+                </div>
+
+                <div>
+                    <label for="product"><p>5. Selecione o combustível</p></label>
+                    <select name="product">
+                        <option value="gasolina">Gasolina</option>
+                        <option value="etanol">Etanol</option>
+                        <option value="diesel">Diesel</option>
+                        <option value="gnv">GNV</option>
+                        <option value="eletricidade">Eletricidade</option>
+                    </select>
+                </div>
+
+                <div class="botoes">
+                    <a href="inicio.html" class="botao">Voltar</a>
+                    <input type="submit" value="Enviar" class="botao">
+                </div>
+
+            </form>
+        </section>
+        
+    </main>
+    
+</body>
+</html>

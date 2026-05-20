@@ -1,0 +1,91 @@
+body {
+    background-color: #5E22F3;
+}
+
+main {
+    display: flex;
+    margin: 10px 150px;
+    /* height: 2000px; */
+    background-color: #fff;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    margin: 20px;
+    font-family: "OCR A Std", "OCR-A", monospace;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    font-family: "OCR A Std", "OCR-A", monospace;
+}
+
+section {
+    font-size: 25px;
+    margin: 10px 100px;
+    margin-bottom: 0px;
+    border: 0;
+    /* border: 3px solid black; */
+    width: 90%; /* Largura máxima no main*/
+
+}
+
+p {
+    font-size: 25px;
+    font-family: "OCR A Std", "OCR-A", monospace;
+}
+
+
+.botao {
+    display: flex;
+    font-size: 20px;
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #5E22F3;
+    color: #fff;
+    border-color: #5E22F3;
+    margin-bottom: 50px;
+    font-family: "OCR A Std", "OCR-A", monospace;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #7747f3;
+}
+
+select {
+    font-size: 25px;
+    font-family: "OCR A Std", "OCR-A", monospace;
+}
+
+input[type="text"], 
+input[type="data"],
+input[type="password"],
+input[type="date"],
+select {
+    width: 80%;
+    height: 30px;
+    font-size: 18px;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+header {
+    margin-bottom: 0px;
+}
